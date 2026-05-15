@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ТвойСтрой — сравнение товаров</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">
+            <h1>🏗️ ТвойСтрой</h1>
+            <p>Материалы, инструмент, всё для стройки и ремонта</p>
+        </div>
+        <div class="search-wrapper">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Поиск товаров...">
+                <button id="searchBtn"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="compare-icon" id="openComparePanelBtn">
+                <i class="fas fa-chart-simple"></i>
+                <span>Сравнить</span>
+                <span class="compare-count" id="compareCount">0</span>
+            </div>
+            <div class="promo-icon" id="promoTriggerBtn">
+                <i class="fas fa-tag"></i>
+                <span>Акции</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav class="categories-nav">
+    <div class="container">
+        <ul class="categories-list" id="categoriesList">
+            <li><button class="category-btn active" data-cat="all">Все товары</button></li>
+            <li><button class="category-btn" data-cat="цемент">Цемент/Смеси</button></li>
+            <li><button class="category-btn" data-cat="краска">Краска</button></li>
+            <li><button class="category-btn" data-cat="клей">Клей/Герметики</button></li>
+            <li><button class="category-btn" data-cat="пол">Пол</button></li>
+            <li><button class="category-btn" data-cat="инструмент">Инструмент</button></li>
+            <li><button class="category-btn" data-cat="акции">🔥 АКЦИИ 🔥</button></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="promo-banner" id="promoBanner">
+        <div class="promo-text">
+            <h2>⚡ СУПЕР ЦЕНЫ НА ИНСТРУМЕНТ ⚡</h2>
+            <p>Скидки до 35% на перфораторы, шуруповерты и плиточные смеси</p>
+        </div>
+        <div class="promo-badge">-35% 🔥</div>
+    </div>
+    <div id="productsContainer" class="products-grid"></div>
+</div>
+
+<!-- панель сравнения -->
+<div id="comparePanel" class="compare-panel">
+    <div class="compare-header">
+        <span><i class="fas fa-chart-line"></i> Сравнение товаров (<span id="comparePanelCount">0</span>/4)</span>
+        <button class="close-compare" id="closeComparePanelBtn">Закрыть</button>
+    </div>
+    <div id="compareItemsList" class="compare-items"></div>
+</div>
+
+<!-- модалка с акциями -->
+<div id="promoModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" id="closeModalBtn">&times;</span>
+        <h3>🔥 Мега-Акция месяца 🔥</h3>
+        <p><strong>При покупке от 5000₽ — набор инструментов в подарок!</strong></p>
+        <img src="https://cdn.vseinstrumenti.ru/images/goods/ruchnoj-instrument/nabory-ruchnogo-instrumenta/948989/560x504/178442541.jpg" alt="набор инструментов акция">
+        <p>Также дарим скидку 10% на керамогранит и штукатурки. Промокод: <strong>СТРОЙКА2025</strong></p>
+        <button style="background:#F47C2E; border:none; padding:12px 28px; border-radius:40px; color:white; font-weight:bold; margin-top:12px; cursor:pointer;" id="closeModalBtn2">Забрать скидку</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 ТвойСтрой — Ваш надёжный партнёр в строительстве.</p>
+</footer>
+
+<!-- Подключаем JavaScript -->
+<script src="main.js"></script>
+</body>
+</html>
